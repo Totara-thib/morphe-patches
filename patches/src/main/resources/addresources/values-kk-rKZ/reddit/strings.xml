@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">18+ жазбаны ашқанда ересектерге арналған мазмұн туралы ескертуді автоматты түрде қабылдайды. Reddit баптауларында ересектерге арналған мазмұн қосу қажет</string>
   <string name="morphe_remove_notification_dialog_title">Хабарлама ұсынысы диалогын жою</string>
   <string name="morphe_remove_notification_dialog_summary">Subreddit-ке кірген кезде хабарлама ұсынысы диалогын автоматты түрде жабады</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW мазмұнын біржола өшіру</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Барлық аккаунттар мен анонимді браузинг үшін NSFW мазмұнын және NSFW іздеу нәтижелерін өшіреді. Бұл әрекетті қайтару мүмкін емес</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Барлық аккаунттар мен анонимді браузинг үшін NSFW мазмұны және NSFW іздеу нәтижелері өшіріледі.
+
+Бұны қолданбада өшіру мүмкін емес. Тек қолданба деректерін тазалау арқылы қайтаруға болады."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW мазмұны біржола өшірілді</string>
+  <string name="morphe_nsfw_blocked_message">NSFW мазмұны біржола өшірілгендіктен, бұл мазмұн қолжетімсіз.</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW ескерту диалогын жою</string>
   <string name="morphe_remove_nsfw_dialog_summary">Subreddit-ке кірген кезде NSFW контент ескертуін автоматты түрде қабылдайды</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

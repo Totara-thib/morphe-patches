@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Tự động chấp nhận cảnh báo nội dung nhạy cảm khi mở bài viết 18+. Yêu cầu nội dung nhạy cảm phải được bật trong cài đặt Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Xóa hộp thoại gợi ý thông báo</string>
   <string name="morphe_remove_notification_dialog_summary">Tự động tắt hộp thoại gợi ý thông báo khi vào subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Vô hiệu hóa vĩnh viễn nội dung NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Vô hiệu hóa nội dung NSFW và kết quả tìm kiếm NSFW cho tất cả tài khoản và duyệt web ẩn danh. Hành động này không thể hoàn tác</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Nội dung NSFW và kết quả tìm kiếm NSFW sẽ bị vô hiệu hóa cho tất cả tài khoản và duyệt web ẩn danh.
+
+Điều này không thể tắt trong ứng dụng. Chỉ việc xóa dữ liệu ứng dụng mới hoàn tác được điều này."</string>
+  <string name="morphe_nsfw_blocked_title">Nội dung NSFW đã bị vô hiệu hóa vĩnh viễn</string>
+  <string name="morphe_nsfw_blocked_message">Nội dung này không khả dụng vì nội dung NSFW đã bị vô hiệu hóa vĩnh viễn.</string>
   <string name="morphe_remove_nsfw_dialog_title">Xóa hộp thoại cảnh báo NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Tự động chấp nhận cảnh báo nội dung NSFW khi vào subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

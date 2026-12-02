@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Αποδέχεται αυτόματα την προειδοποίηση για περιεχόμενο ενηλίκων κατά το άνοιγμα μιας ανάρτησης 18+. Απαιτείται το περιεχόμενο ενηλίκων να είναι ενεργοποιημένο στις ρυθμίσεις του Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Αφαίρεση του διαλόγου \"Προτεινόμενη Ειδοποίηση\"</string>
   <string name="morphe_remove_notification_dialog_summary">Απορρίπτει αυτόματα το παράθυρο διαλόγου υποδείξεων ειδοποιήσεων κατά την επίσκεψη σε ένα subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Απενεργοποίηση μόνιμα του περιεχομένου NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Απενεργοποιεί το περιεχόμενο NSFW και τα αποτελέσματα αναζήτησης NSFW για όλους τους λογαριασμούς και την ανώνυμη περιήγηση. Αυτό δεν μπορεί να αναιρεθεί</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Το περιεχόμενο NSFW και τα αποτελέσματα αναζήτησης NSFW θα απενεργοποιηθούν για όλους τους λογαριασμούς και την ανώνυμη περιήγηση.
+
+Αυτό δεν μπορεί να απενεργοποιηθεί μέσα από την εφαρμογή. Μόνο η εκκαθάριση των δεδομένων της εφαρμογής το αναιρεί."</string>
+  <string name="morphe_nsfw_blocked_title">Το περιεχόμενο NSFW είναι μόνιμα απενεργοποιημένο</string>
+  <string name="morphe_nsfw_blocked_message">Αυτό το περιεχόμενο δεν είναι διαθέσιμο επειδή το περιεχόμενο NSFW είναι μόνιμα απενεργοποιημένο.</string>
   <string name="morphe_remove_nsfw_dialog_title">Αφαίρεση διαλόγου προειδοποίησης \"NSFW\"</string>
   <string name="morphe_remove_nsfw_dialog_summary">Αποδέχεται αυτόματα την προειδοποίηση περιεχομένου NSFW κατά την επίσκεψη σε ένα subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

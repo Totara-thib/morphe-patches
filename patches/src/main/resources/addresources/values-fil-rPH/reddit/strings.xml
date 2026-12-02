@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Awtomatikong tinatanggap ang babala sa mature content kapag nagbubukas ng 18+ post. Kinakailangang naka-enable ang mature content sa mga setting ng Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Alisin ang notification suggestion dialog</string>
   <string name="morphe_remove_notification_dialog_summary">Awtomatikong itatanggal ang suhestiyon ng notipikasyon kapag binisita ang isang subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Permanenteng i-disable ang NSFW content</string>
+  <string name="morphe_permanently_disable_nsfw_summary">I-di-disable ang NSFW content at mga resulta ng NSFW search para sa lahat ng account at anonymous browsing. Hindi na ito maaaring bawiin</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Ang NSFW content at mga resulta ng NSFW search ay i-di-disable para sa lahat ng account at anonymous browsing.
+
+Hindi na ito maaaring i-off sa app. Mababawi lamang ito sa pamamagitan ng pag-clear ng app data."</string>
+  <string name="morphe_nsfw_blocked_title">Permanente nang naka-disable ang NSFW content</string>
+  <string name="morphe_nsfw_blocked_message">Hindi available ang content na ito dahil permanente nang naka-disable ang NSFW content.</string>
   <string name="morphe_remove_nsfw_dialog_title">Alisin ang NSFW warning dialog</string>
   <string name="morphe_remove_nsfw_dialog_summary">Awtomatikong tinatanggap ang babala sa NSFW na nilalaman kapag bumibisita sa isang subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

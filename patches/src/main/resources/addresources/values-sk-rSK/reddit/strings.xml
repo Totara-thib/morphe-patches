@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Pri otváraní príspevku 18+ automaticky prijíma varovanie o obsahu pre dospelých. Vyžaduje zapnutý obsah pre dospelých v nastaveniach Redditu</string>
   <string name="morphe_remove_notification_dialog_title">Skryť návrh notifikácií</string>
   <string name="morphe_remove_notification_dialog_summary">Automaticky zatvorí dialógové okno s návrhom notifikácie pri návšteve subredditu</string>
+  <string name="morphe_permanently_disable_nsfw_title">Trvalo zakázať obsah NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Zakáže obsah NSFW a výsledky vyhľadávania NSFW pre všetky účty a anonymné prehliadanie. Túto operáciu nemožno vziať späť</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Obsah NSFW a výsledky vyhľadávania NSFW budú zakázané pre všetky účty a anonymné prehliadanie.
+
+V aplikácii je toto nastavenie možné vypnúť. Operáciu zruší len vymazanie údajov aplikácie."</string>
+  <string name="morphe_nsfw_blocked_title">Obsah NSFW je trvalo zakázaný</string>
+  <string name="morphe_nsfw_blocked_message">Tento obsah nie je k dispozícii, pretože obsah NSFW je trvalo zakázaný.</string>
   <string name="morphe_remove_nsfw_dialog_title">Odstrániť varovanie pre NSFW obsah</string>
   <string name="morphe_remove_nsfw_dialog_summary">Automaticky akceptuje upozornenie na NSFW obsah pri návšteve subredditu</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

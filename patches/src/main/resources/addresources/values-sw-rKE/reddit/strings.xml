@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Hukubali kiotomatiki onyo la maudhui ya watu wazima unapofungua chapisho la 18+. Inahitaji maudhui ya watu wazima yawe yamewashwa katika mipangilio ya Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Ondoa dialog ya pendekezo la taarifa</string>
   <string name="morphe_remove_notification_dialog_summary">Hufunga kiotomatiki kidirisha cha pendekezo la taarifa unapotembelea subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Zima maudhui ya NSFW moja kwa moja</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Huzima maudhui ya NSFW na matokeo ya utafutaji wa NSFW kwa akaunti zote na uvinjari wa siri. Hii haiwezi kubadilishwa</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Maudhui ya NSFW na matokeo ya utafutaji wa NSFW yatazimwa kwa akaunti zote na uvinjari wa siri.
+
+Hii haiwezi kuzimwa ndani ya programu. Kufuta data ya programu pekee ndiko kunakoweza kuirejesha."</string>
+  <string name="morphe_nsfw_blocked_title">Maudhui ya NSFW yamezimwa moja kwa moja</string>
+  <string name="morphe_nsfw_blocked_message">Maudhui haya hayapatikani kwa sababu maudhui ya NSFW yamezimwa moja kwa moja.</string>
   <string name="morphe_remove_nsfw_dialog_title">Ondoa dialog ya onyo la NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Hukubali kiotomatiki onyo la maudhui ya NSFW unapotembelea subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

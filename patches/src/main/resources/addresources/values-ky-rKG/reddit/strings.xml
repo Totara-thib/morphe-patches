@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">18+ постту ачканда чоңдорго гана арналган мазмун боюнча эскертүүнү автоматтык түрдө кабыл алат. Reddit жөндөөлөрүндө чоңдорго гана арналган мазмун күйгүзүлгөн болушу керек</string>
   <string name="morphe_remove_notification_dialog_title">Билдирүүлөр боюнча сунуш диалогин алып салуу</string>
   <string name="morphe_remove_notification_dialog_summary">Subreddit\'ке киргенде билдирүү сунушунун диалогин автоматтык түрдө жабат</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW мазмунун биротокою өчүрүү</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Бардык аккаунттар жана анонимдүү издөө үчүн NSFW мазмунун жана NSFW издөө натыйжаларын өчүрөт. Бул аракетти кайтарылбайт</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Бардык аккаунттар жана анонимдүү издөө үчүн NSFW мазмуну жана NSFW издөө натыйжалары өчүрүлөт.
+
+Муну тиркемеден кайра күйгүзүү мүмкүн эмес. Бул аракетти тиркеменин маалыматтарын тазалоо менен гана артка кайтарууга болот."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW мазмуну биротокою өчүрүлгөн</string>
+  <string name="morphe_nsfw_blocked_message">NSFW мазмуну биротокою өчүрүлгөндүктөн, бул мазмун жеткиликсиз.</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW эскертүү диалогин алып салуу</string>
   <string name="morphe_remove_nsfw_dialog_summary">Subreddit\'ке киргенде NSFW мазмуну боюнча эскертүүнү автоматтык түрдө кабыл алат</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">18歳以上向け投稿を開く際に、成人向けコンテンツの警告を自動的に承諾します。Redditの設定で成人向けコンテンツが有効になっている必要があります</string>
   <string name="morphe_remove_notification_dialog_title">通知の提案ダイアログを削除</string>
   <string name="morphe_remove_notification_dialog_summary">subreddit を開いたときに表示される通知案内のポップアップを自動的に閉じます</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFWコンテンツを完全に無効にする</string>
+  <string name="morphe_permanently_disable_nsfw_summary">すべてのアカウントおよび匿名閲覧において、NSFWコンテンツとNSFW検索結果を無効にします。この操作は取り消せません</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"すべてのアカウントおよび匿名閲覧において、NSFWコンテンツとNSFW検索結果が無効になります。
+
+この設定はアプリ内ではオフにできません。アプリデータを消去することでのみ取り消せます。"</string>
+  <string name="morphe_nsfw_blocked_title">NSFWコンテンツは完全に無効になっています</string>
+  <string name="morphe_nsfw_blocked_message">NSFWコンテンツが完全に無効になっているため、このコンテンツは利用できません。</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW 警告ダイアログを削除</string>
   <string name="morphe_remove_nsfw_dialog_summary">subreddit を開いたときに表示される NSFW コンテンツ警告に自動で同意します</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

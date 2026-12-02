@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">ავტომატურად ეთანხმება ზრდასრულთა კონტენტის გაფრთხილებას 18+ პოსტის გახსნისას. საჭიროებს ზრდასრულთა კონტენტის ჩართვას Reddit-ის პარამეტრებში</string>
   <string name="morphe_remove_notification_dialog_title">შეტყობინების შეთავაზების დიალოგის წაშლა</string>
   <string name="morphe_remove_notification_dialog_summary">ავტომატურად ხურავს შეტყობინების შეთავაზების დიალოგის ფანჯარას subreddit-ის მონახულებისას</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW კონტენტის მუდმივად გათიშვა</string>
+  <string name="morphe_permanently_disable_nsfw_summary">რთავს NSFW კონტენტსა და NSFW ძიების შედეგებს ყველა ანგარიშისთვის და ანონიმური ბრაუზინგისთვის. ამ მოქმედების გაუქმება შეუძლებელია</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW კონტენტი და NSFW ძიების შედეგები გაითიშება ყველა ანგარიშისთვის და ანონიმური ბრაუზინგისთვის.
+
+ამის ჩართვა აპლიკაციაში შეუძლებელია. ამის გასაუკვეთებლად საჭიროა მხოლოდ აპლიკაციის მონაცემების გასუფთავება."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW კონტენტი მუდმივად გათიშულია</string>
+  <string name="morphe_nsfw_blocked_message">ეს კონტენტი მიუწვდომელია, რადგან NSFW კონტენტი მუდმივად გათიშულია.</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW გაფრთხილების დიალოგის წაშლა</string>
   <string name="morphe_remove_nsfw_dialog_summary">ავტომატურად ადასტურებს NSFW კონტენტის გაფრთხილებას subreddit-ის მონახულებისას</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

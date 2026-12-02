@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Automatski prihvata upozorenje o sadržaju za odrasle pri otvaranju objave 18+. Zahteva da sadržaj za odrasle bude omogućen u Reddit podešavanjima</string>
   <string name="morphe_remove_notification_dialog_title">Уклони дијалог за предлог обавештења</string>
   <string name="morphe_remove_notification_dialog_summary">Аутоматски отклања предлог за дијалог обавештења приликом посете сабредиту</string>
+  <string name="morphe_permanently_disable_nsfw_title">Trajno onemogući NSFW sadržaj</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Onemogućava NSFW sadržaj i NSFW rezultate pretrage za sve naloge i anonimno pretraživanje. Ova radnja se ne može poništiti</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW sadržaj i NSFW rezultati pretrage biće onemogućeni za sve naloge i anonimno pretraživanje.
+
+Ovo se ne može isključiti u aplikaciji. Samo brisanje podataka aplikacije može poništiti ovu radnju."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW sadržaj je trajno onemogućen</string>
+  <string name="morphe_nsfw_blocked_message">Ovaj sadržaj nije dostupan jer je NSFW sadržaj trajno onemogućen.</string>
   <string name="morphe_remove_nsfw_dialog_title">Уклони дијалог за упозорење NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Аутоматски прихвата упозорење о садржају за одрасле приликом посете подфоруму</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

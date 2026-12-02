@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">بە شێوەیەکی ئۆتۆماتیکی ئاگاداریکردنەوەی ناوەڕۆکی پێگەیشتوو قبوڵ دەکات لە کاتی کردنەوەی پۆستێکی +١٨. پێویستە ناوەڕۆکی پێگەیشتوو لە ڕێکخستنەکانی Reddit چالاک بکرێت</string>
   <string name="morphe_remove_notification_dialog_title">دیالۆگی پێشنیاری ئاگادارکردنەوە لابەرە</string>
   <string name="morphe_remove_notification_dialog_summary">بە شێوەیەکی ئۆتۆماتیکی دیالۆگی پێشنیاری ئاگادارکردنەوە لادەبات کاتێک سەردانی سابڕێدیتێک دەکەیت</string>
+  <string name="morphe_permanently_disable_nsfw_title">بە شێوەیەکی هەمیشەیی ناوەڕۆکی NSFW ڕابگرە</string>
+  <string name="morphe_permanently_disable_nsfw_summary">ناوەڕۆکی NSFW و ئەنجامەکانی گەڕانی NSFW بۆ هەموو هەژمارەکان و بڕاوەری بەناونیشان ڕادەگرێت. ئەمە ناگەڕێتەوە</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"ناوەڕۆکی NSFW و ئەنجامەکانی گەڕانی NSFW بۆ هەموو هەژمارەکان و بڕاوەری بەناونیشان ڕادەگیرێت.
+
+ئەمە ناکرێت لەناو ئەپەکەدا کوژێنرێتەوە. تەنها پاککردنەوەی داتاکانی ئەپەکە دەتوانێت بیگێڕێتەوە."</string>
+  <string name="morphe_nsfw_blocked_title">ناوەڕۆکی NSFW بە شێوەیەکی هەمیشەیی ڕاگیراوە</string>
+  <string name="morphe_nsfw_blocked_message">ئەم ناوەڕۆکە بەردەست نییە چونکە ناوەڕۆکی NSFW بە شێوەیەکی هەمیشەیی ڕاگیراوە.</string>
   <string name="morphe_remove_nsfw_dialog_title">لابردنی دیالۆگی ئاگادارکردنەوەی NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">بە شێوەیەکی ئۆتۆماتیکی ئاگادارکردنەوەی ناوەڕۆکی NSFW قبوڵ دەکات کاتێک سەردانی سابڕێدیتێک دەکەیت</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

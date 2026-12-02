@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Acceptă automat avertizarea privind conținutul matur khi deschizi o postare 18+. Necesită ca conținutul matur să fie activat în setările Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Elimină dialogul de sugestie a notificărilor</string>
   <string name="morphe_remove_notification_dialog_summary">Închide automat sugestia de notificare când vizitezi un subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Dezactivează permanent conținutul NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Dezactivează conținutul NSFW și rezultatele căutării NSFW pentru toate conturile și navigarea anonimă. Această acțiune nu poate fi anulată</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Conținutul NSFW și rezultatele căutării NSFW vor fi dezactivate pentru toate conturile și navigarea anonimă.
+
+Această setare nu poate fi modificată în aplicație. Doar ștergerea datelor aplicației anulează această acțiune."</string>
+  <string name="morphe_nsfw_blocked_title">Conținutul NSFW este dezactivat permanent</string>
+  <string name="morphe_nsfw_blocked_message">Acest conținut nu este disponibil deoarece conținutul NSFW este dezactivat permanent.</string>
   <string name="morphe_remove_nsfw_dialog_title">Elimină dialogul de avertisment NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Acceptă automat avertismentul de conținut NSFW când vizitați un subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

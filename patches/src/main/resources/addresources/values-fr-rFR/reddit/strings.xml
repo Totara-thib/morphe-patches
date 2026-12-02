@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Accepte automatiquement l\'avertissement relatif au contenu sensible lors de l\'ouverture d\'un post réservée aux 18 ans et plus. Nécessite que contenu sensible soit activé dans les paramètres de Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Supprimer la boîte de dialogue de suggestion de notification</string>
   <string name="morphe_remove_notification_dialog_summary">Ferme automatiquement la boîte de dialogue de suggestion de notifications lors de la visite d\'un subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Désactiver définitivement le contenu NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Désactive le contenu NSFW et les résultats de recherche NSFW pour tous les comptes et la navigation anonyme. Cette action est irréversible</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Le contenu NSFW et les résultats de recherche NSFW seront désactivés pour tous les comptes et la navigation anonyme.
+
+Ceci ne peut pas être désactivé dans l'application. Seul l'effacement des données de l'application permet de l'annuler."</string>
+  <string name="morphe_nsfw_blocked_title">Le contenu NSFW est définitivement désactivé</string>
+  <string name="morphe_nsfw_blocked_message">Ce contenu est indisponible car le contenu NSFW est définitivement désactivé.</string>
   <string name="morphe_remove_nsfw_dialog_title">Supprimer la boîte de dialogue d\'avertissement NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Accepte automatiquement l\'avertissement de contenu NSFW lors de la visite d\'un subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">هنگام باز کردن پست‌های ۱۸+، هشدار محتوای بزرگسال را به‌طور خودکار می‌پذیرد. این قابلیت مستلزم فعال بودن محتوای بزرگسال در تنظیمات Reddit است</string>
   <string name="morphe_remove_notification_dialog_title">حذف گفت‌وگوی پیشنهاد اعلان</string>
   <string name="morphe_remove_notification_dialog_summary">هنگام بازدید از یک ساب‌ردیت، گفت‌وگوی پیشنهاد اعلان را به‌طور خودکار می‌بندد</string>
+  <string name="morphe_permanently_disable_nsfw_title">غیرفعال کردن دائمی محتوای NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">محتوای NSFW و نتایج جستجوی NSFW را برای تمامی حساب‌ها و مرور ناشناس غیرفعال می‌کند. این عملیات قابل بازگشت نیست</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"محتوای NSFW و نتایج جستجوی NSFW برای تمامی حساب‌ها و مرور ناشناس غیرفعال خواهند شد.
+
+این قابلیت را نمی‌توان در برنامه خاموش کرد. تنها با پاک کردن داده‌های برنامه، این تغییر بازگردان می‌شود."</string>
+  <string name="morphe_nsfw_blocked_title">محتوای NSFW به‌طور دائمی غیرفعال است</string>
+  <string name="morphe_nsfw_blocked_message">این محتوا در دسترس نیست زیرا محتوای NSFW به‌طور دائمی غیرفعال شده است.</string>
   <string name="morphe_remove_nsfw_dialog_title">حذف گفت‌وگوی هشدار NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">هنگام بازدید از یک ساب‌ردیت، هشدار محتوای NSFW را به‌طور خودکار می‌پذیرد</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

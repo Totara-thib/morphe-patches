@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Menerima amaran kandungan matang secara automatik apabila membuka hantaran 18+. Memerlukan kandungan matang didayakan dalam tetapan Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Alih keluar dialog cadangan pemberitahuan</string>
   <string name="morphe_remove_notification_dialog_summary">Menutup dialog cadangan pemberitahuan secara automatik apabila melawati subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Nyahaktifkan kandungan NSFW secara kekal</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Menyahaktifkan kandungan NSFW dan hasil carian NSFW untuk semua akaun dan pelayaran tanpa nama. Ini tidak boleh dibatalkan</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Kandungan NSFW dan hasil carian NSFW akan dinyahaktifkan untuk semua akaun dan pelayaran tanpa nama.
+
+Ini tidak boleh dimatikan dalam apl. Hanya pembersihan data apl yang boleh membatalkannya."</string>
+  <string name="morphe_nsfw_blocked_title">Kandungan NSFW dinyahaktifkan secara kekal</string>
+  <string name="morphe_nsfw_blocked_message">Kandungan ini tidak tersedia kerana kandungan NSFW dinyahaktifkan secara kekal.</string>
   <string name="morphe_remove_nsfw_dialog_title">Alih keluar dialog amaran NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Menerima amaran kandungan NSFW secara automatik apabila melawat subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

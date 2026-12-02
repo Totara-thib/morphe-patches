@@ -767,7 +767,7 @@ Second \"item\" text"</string>
   <string name="morphe_music_lyrics_word_cloud_proper_nouns_summary">الأسماء المستبعدة من سحابة الكلمات المحلية. اضغط للتعديل</string>
   <string name="morphe_music_lyrics_word_cloud_proper_nouns_label">الأسماء العلم (مفصولة بفاصلة أو مسافة أو سطر)</string>
   <string name="morphe_music_lyrics_cover_style_params_title">معلمات نمط الغلاف</string>
-  <string name="morphe_music_lyrics_cover_style_params_summary">جميع معلمات الإعداد المسبق للغلاف في ملف JSON واحد. اضغط للتعديل</string>
+  <string name="morphe_music_lyrics_cover_style_params_summary">All cover preset parameters in one JSON. Tap to edit</string>
   <string name="morphe_music_lyrics_cover_style_params_label">ملف JSON للمعلمات</string>
   <string name="morphe_music_lyrics_share_story_loading">جاري إنشاء القصة…</string>
   <string name="morphe_music_lyrics_share_story_failed">تعذر إنشاء القصة</string>

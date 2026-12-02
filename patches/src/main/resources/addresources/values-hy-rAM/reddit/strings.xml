@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Ավտոմատ կերպով ընդունում է հասուն բովանդակության զգուշացումը 18+ գրառումը բացելիս: Պահանջվում է, որ Reddit-ի կարգավորումներում միացված լինի հասուն բովանդակության հնարավորությունը</string>
   <string name="morphe_remove_notification_dialog_title">Հեռացնել ծանուցումների առաջարկի երկխոսությունը</string>
   <string name="morphe_remove_notification_dialog_summary">Ավտոմատ կերպով փակում է ծանուցման առաջարկի պատուհանը subreddit այցելելիս</string>
+  <string name="morphe_permanently_disable_nsfw_title">Մշտապես անջատել NSFW բովանդակությունը</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Անջատում է NSFW բովանդակությունը և NSFW որոնման արդյունքները բոլոր հաշիվների և անանուն շրջայցի համար: Սա հնարավոր չէ չեղարկել</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW բովանդակությունը և NSFW որոնման արդյունքները կանջատվեն բոլոր հաշիվների և անանուն շրջայցի համար:
+
+Սա հնարավոր չէ անջատել հավելվածի միջոցով: Միայն հավելվածի տվյալների մաքրումը կչեղարկի այն:"</string>
+  <string name="morphe_nsfw_blocked_title">NSFW բովանդակությունը մշտապես անջատված է</string>
+  <string name="morphe_nsfw_blocked_message">Այս բովանդակությունը հասանելի չէ, քանի որ NSFW բովանդակությունը մշտապես անջատված է:</string>
   <string name="morphe_remove_nsfw_dialog_title">Հեռացնել NSFW զգուշացման երկխոսությունը</string>
   <string name="morphe_remove_nsfw_dialog_summary">Ավտոմատ կերպով ընդունում է NSFW բովանդակության զգուշացումը subreddit այցելելիս</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

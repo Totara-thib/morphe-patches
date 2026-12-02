@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Acepta automáticamente la advertencia de contenido para adultos al abrir una publicación para mayores de 18 años. Requiere que el contenido para adultos esté habilitado en la configuración de Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Eliminar diálogo de sugerencia de notificaciones</string>
   <string name="morphe_remove_notification_dialog_summary">Descarta automáticamente el diálogo de sugerencia de notificaciones al visitar un subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Desactivar permanentemente el contenido NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Desactiva el contenido NSFW y los resultados de búsqueda NSFW para todas las cuentas y la navegación anónima. Esta acción no se puede deshacer</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"El contenido NSFW y los resultados de búsqueda NSFW se desactivarán para todas las cuentas y la navegación anónima.
+
+Esto no se puede desactivar en la aplicación. Solo borrar los datos de la aplicación lo deshace."</string>
+  <string name="morphe_nsfw_blocked_title">El contenido NSFW está desactivado permanentemente</string>
+  <string name="morphe_nsfw_blocked_message">Este contenido no está disponible porque el contenido NSFW está desactivado permanentemente.</string>
   <string name="morphe_remove_nsfw_dialog_title">Eliminar diálogo de advertencia NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Acepta automáticamente la advertencia de contenido NSFW al visitar un subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

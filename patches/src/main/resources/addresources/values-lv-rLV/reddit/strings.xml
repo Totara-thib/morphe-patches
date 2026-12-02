@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Automātiski apstiprina brīdinājumu par pieaugušo saturu, atverot ierakstu 18+. Nepieciešams, lai Reddit iestatījumos būtu iespējots pieaugušo saturs</string>
   <string name="morphe_remove_notification_dialog_title">Noņemt paziņojumu par ieteikumiem</string>
   <string name="morphe_remove_notification_dialog_summary">Automātiski aizver paziņojumu ieteikumu dialogu, apmeklējot subredditu</string>
+  <string name="morphe_permanently_disable_nsfw_title">Pastāvīgi deaktivēt NSFW saturu</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Deaktivē NSFW saturu un NSFW meklēšanas rezultātus visiem kontiem un anonīmai pārlūkošanai. Šo darbību nevar atsaukt</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW saturs un NSFW meklēšanas rezultāti tiks deaktivēti visiem kontiem un anonīmai pārlūkošanai.
+
+Šo iestatījumu nevar izmainīt lietotnē. To var atsaukt tikai, izdzēšot lietotnes datus."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW saturs ir pastāvīgi deaktivēts</string>
+  <string name="morphe_nsfw_blocked_message">Šis saturs nav pieejams, jo NSFW saturs ir pastāvīgi deaktivēts.</string>
   <string name="morphe_remove_nsfw_dialog_title">Noņemt NSFW brīdinājuma dialogu</string>
   <string name="morphe_remove_nsfw_dialog_summary">Automātiski apstiprina NSFW satura brīdinājumu, apmeklējot subredditu</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

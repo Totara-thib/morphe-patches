@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">ยอมรับคำเตือนเนื้อหาสำหรับผู้ใหญ่โดยอัตโนมัติเมื่อเปิดโพสต์ 18+ จำเป็นต้องเปิดใช้งานเนื้อหาสำหรับผู้ใหญ่ในการตั้งค่าของ Reddit</string>
   <string name="morphe_remove_notification_dialog_title">นำกล่องโต้ตอบคำแนะนำการแจ้งเตือนออก</string>
   <string name="morphe_remove_notification_dialog_summary">ปิดกล่องโต้ตอบคำแนะนำการแจ้งเตือนโดยอัตโนมัติเมื่อเข้าสู่ subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">ปิดใช้งานเนื้อหา NSFW อย่างถาวร</string>
+  <string name="morphe_permanently_disable_nsfw_summary">ปิดใช้งานเนื้อหา NSFW และผลการค้นหา NSFW สำหรับทุกบัญชีและการท่องเว็บแบบไม่ระบุตัวตน การดำเนินการนี้ไม่สามารถย้อนกลับได้</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"เนื้อหา NSFW และผลการค้นหา NSFW จะถูกปิดใช้งานสำหรับทุกบัญชีและการท่องเว็บแบบไม่ระบุตัวตน
+
+ไม่สามารถปิดการตั้งค่านี้ในแอปได้ การล้างข้อมูลแอปเท่านั้นที่จะย้อนกลับการดำเนินการนี้ได้"</string>
+  <string name="morphe_nsfw_blocked_title">เนื้อหา NSFW ถูกปิดใช้งานอย่างถาวร</string>
+  <string name="morphe_nsfw_blocked_message">ไม่สามารถแสดงเนื้อหานี้ได้เนื่องจากเนื้อหา NSFW ถูกปิดใช้งานอย่างถาวร</string>
   <string name="morphe_remove_nsfw_dialog_title">นำกล่องโต้ตอบคำเตือน NSFW ออก</string>
   <string name="morphe_remove_nsfw_dialog_summary">ยอมรับคำเตือนเนื้อหา NSFW โดยอัตโนมัติเมื่อเข้าชม subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">يقبل تحذير المحتوى المخصص للبالغين تلقائيًا عند فتح منشور +18. يتطلب تفعيل المحتوى المخصص للبالغين في إعدادات Reddit</string>
   <string name="morphe_remove_notification_dialog_title">إزالة مربع حوار اقتراح الإشعارات</string>
   <string name="morphe_remove_notification_dialog_summary">يقوم بإخفاء حوار اقتراح الإشعار تلقائيًا عند زيارة subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">تعطيل محتوى NSFW نهائيًا</string>
+  <string name="morphe_permanently_disable_nsfw_summary">تعطيل محتوى NSFW ونتائج بحث NSFW لجميع الحسابات والتصفح المجهول. لا يمكن التراجع عن هذا الإجراء</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"سيتم تعطيل محتوى NSFW ونتائج بحث NSFW لجميع الحسابات والتصفح المجهول.
+
+لا يمكن إيقاف هذا الخيار من داخل التطبيق. مسح بيانات التطبيق هو الطريقة الوحيدة للتراجع عن ذلك."</string>
+  <string name="morphe_nsfw_blocked_title">محتوى NSFW معطل نهائيًا</string>
+  <string name="morphe_nsfw_blocked_message">هذا المحتوى غير متاح لأن محتوى NSFW معطل نهائيًا.</string>
   <string name="morphe_remove_nsfw_dialog_title">إزالة مربع حوار تحذير NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">يقبل تلقائيًا تحذير المحتوى غير اللائق (NSFW) عند زيارة subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

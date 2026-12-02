@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Automatikusan elfogadja a felnőtt tartalom figyelmeztetést 18+ posztok megnyitásakor. Ehhez a felnőtt tartalomnak engedélyezve kell lennie a Reddit beállításokban</string>
   <string name="morphe_remove_notification_dialog_title">Értesítési javaslat ablak eltávolítása</string>
   <string name="morphe_remove_notification_dialog_summary">Automatikusan elutasítja az értesítési javaslatok ablakot egy subreddit felkeresésekor</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW tartalmak végleges tiltása</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Tiltja az NSFW tartalmakat és az NSFW keresési eredményeket minden fiók számára és az anonim böngészésnél is. Ez a művelet visszafordíthatatlan</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Az NSFW tartalmak és az NSFW keresési eredmények minden fiók számára és az anonim böngészésnél is le lesz tiltszve.
+
+Ez az alkalmazásban nem kapcsolható ki. Csak az alkalmazás adatainak törlése tudja visszaállítani."</string>
+  <string name="morphe_nsfw_blocked_title">Az NSFW tartalmak véglegesen le vannak tiltva</string>
+  <string name="morphe_nsfw_blocked_message">Ez a tartalom nem érhető el, mert az NSFW tartalmak véglegesen le vannak tiltva.</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW tartalomra figyelmeztető ablak elrejtése</string>
   <string name="morphe_remove_nsfw_dialog_summary">Automatikusan elfogadja az NSFW-figyelmeztetést egy subreddit felkeresésekor</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

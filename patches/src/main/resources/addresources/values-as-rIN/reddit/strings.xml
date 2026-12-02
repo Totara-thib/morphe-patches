@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">১৮+ পোষ্ট খোলাৰ সময়ত পৰিপক্ক বিষয়বস্তুৰ সতৰ্কবাণী স্বয়ংক্ৰীয়ভাৱে গ্ৰহণ কৰে। ইয়াৰ বাবে Reddit ছেটিংছত পৰিপক্ক বিষয়বস্তু সক্ৰিয় কৰিব লাগিব</string>
   <string name="morphe_remove_notification_dialog_title">নটিফিকেচন পৰামৰ্শ ডায়েলগটো আঁতৰাওক</string>
   <string name="morphe_remove_notification_dialog_summary">এটা subreddit ভিজিট কৰোঁতে নোটিফিকেচন পৰামৰ্শ ডায়ালগটো স্বয়ংক্ৰিয়ভাৱে আঁতৰায়</string>
+  <string name="morphe_permanently_disable_nsfw_title">স্থায়ীভাৱে NSFW সমলসমূহ নিষ্ক্ৰিয় কৰক</string>
+  <string name="morphe_permanently_disable_nsfw_summary">সকলো একাউণ্ট আৰু বেনামী ব্ৰাউজিঙৰ বাবে NSFW সমল আৰু NSFW সন্ধানৰ ফলাফলসমূহ নিষ্ক্ৰিয় কৰে। এইটো পুনৰ ঘূৰাই আনিব নোৱাৰি</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"সকলো একাউণ্ট আৰু বেনামী ব্ৰাউজিঙৰ বাবে NSFW সমল আৰু NSFW সন্ধানৰ ফলাফলসমূহ নিষ্ক্ৰিয় কৰা হ'ব।
+
+এইটো এপৰ ভিতৰত বন্ধ কৰিব নোৱাৰি। কেৱল এপৰ ডেটা মচিলেহে ই পুনৰ সক্ৰিয় হয়।"</string>
+  <string name="morphe_nsfw_blocked_title">NSFW সমলসমূহ স্থায়ীভাৱে নিষ্ক্ৰিয় কৰা হৈছে</string>
+  <string name="morphe_nsfw_blocked_message">NSFW সমলসমূহ স্থায়ীভাৱে নিষ্ক্ৰিয় কৰা হোৱাৰ বাবে এই সমলটো উপলব্ধ নহয়।</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW সতৰ্কবাণী ডায়েলগটো আঁতৰাওক</string>
   <string name="morphe_remove_nsfw_dialog_summary">এটা subreddit ভিজিট কৰোঁতে NSFW সমলৰ সতৰ্কবাণী স্বয়ংক্ৰিয়ভাৱে গ্ৰহণ কৰে</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

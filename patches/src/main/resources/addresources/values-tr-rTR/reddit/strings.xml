@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">18+ bir gönderi açıldığında yetişkin içerik uyarısını otomatik olarak kabul eder. Reddit ayarlarında yetişkin içeriğin etkinleştirilmiş olması gerekir</string>
   <string name="morphe_remove_notification_dialog_title">Bildirim öneri iletişim kutusunu kaldır</string>
   <string name="morphe_remove_notification_dialog_summary">Bir subreddit ziyaret edildiğinde bildirim önerisi iletişim kutusunu otomatik olarak kapatır</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW içeriği kalıcı olarak devre dışı bırak</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Tüm hesaplar ve gizli gezinme için NSFW içeriği ve NSFW arama sonuçlarını devre dışı bırakır. Bu işlem geri alınamaz</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Tüm hesaplar ve gizli gezinme için NSFW içeriği ve NSFW arama sonuçları devre dışı bırakılacaktır.
+
+Bu işlem uygulama içinden kapatılamaz. Yalnızca uygulama verilerini temizlemek bunu geri alır."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW içeriği kalıcı olarak devre dışı bırakıldı</string>
+  <string name="morphe_nsfw_blocked_message">NSFW içeriği kalıcı olarak devre dışı bırakıldığı için bu içeriğe ulaşılamıyor.</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW uyarı iletişim kutusunu kaldır</string>
   <string name="morphe_remove_nsfw_dialog_summary">Bir subreddit\'i ziyaret ederken NSFW içerik uyarısını otomatik olarak kabul eder</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Automatiškai sutinka su įspėjimu apie turinį suaugusiems atidarant 18+ įrašą. Reikia, kad Reddit nustatymuose būtų įjungtas turinys suaugusiems</string>
   <string name="morphe_remove_notification_dialog_title">Pašalinti pranešimo pasiūlymą dialogo langas</string>
   <string name="morphe_remove_notification_dialog_summary">Automatiškai uždaro pranešimo pasiūlymo dialogo langą, kai aplankyta subredditas</string>
+  <string name="morphe_permanently_disable_nsfw_title">Visam laikui išjungti NSFW turinį</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Išjungia NSFW turinį ir NSFW paieškos rezultatus visoms paskyroms ir anoniminiam naršymui. Šio veiksmo atšaukti neįmanoma</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW turinys ir NSFW paieškos rezultatai bus išjungti visoms paskyroms ir anoniminiam naršymui.
+
+Programėlėje šios funkcijos įjungti nebebus galima. Galima atkurti tik išvalius programėlės duomenis."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW turinys išjungtas visiems laikui</string>
+  <string name="morphe_nsfw_blocked_message">Šis turinys neprieinamas, nes NSFW turinys išjungtas visiems laikui.</string>
   <string name="morphe_remove_nsfw_dialog_title">Paslėpti NSFW ispėjimą</string>
   <string name="morphe_remove_nsfw_dialog_summary">Automatiškai sutinka įspėjimą dėl SFW turinio, kai lankomas subredditas</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

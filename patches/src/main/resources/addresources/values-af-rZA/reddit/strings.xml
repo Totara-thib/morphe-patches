@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Aanvaar outomaties die volwasse inhoud-waarskuwing wanneer \'n 18+ plasing geopen word. Vereis dat volwasse inhoud in Reddit-instellings geaktiveer is</string>
   <string name="morphe_remove_notification_dialog_title">Verwyder kennisgewing-voorstel-dialoog</string>
   <string name="morphe_remove_notification_dialog_summary">Sluit die kennisgewingvoorstel-dialoog outomaties wanneer \'n subreddit besoek word</string>
+  <string name="morphe_permanently_disable_nsfw_title">Deaktiveer NSFW-inhoud permanent</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Deaktiveer NSFW-inhoud en NSFW-soekresultate vir alle rekenings en anonieme blaai. Dit kan nie ongedaan gemaak word nie</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW-inhoud en NSFW-soekresultate sal gedeaktiveer word vir alle rekenings en anonieme blaai.
+
+Dit kan nie in die toepassing afgeskakel word nie. Slegs die skoonmaak van toepassingdata maak dit ongedaan."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW-inhoud is permanent gedeaktiveer</string>
+  <string name="morphe_nsfw_blocked_message">Hierdie inhoud is nie beskikbaar nie omdat NSFW-inhoud permanent gedeaktiveer is.</string>
   <string name="morphe_remove_nsfw_dialog_title">Verwyder NSFW waarskuwing-dialoog</string>
   <string name="morphe_remove_nsfw_dialog_summary">Outomaties aanvaar die NSFW-inhoudwaarskuwing wanneer \'n subreddit besoek word</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

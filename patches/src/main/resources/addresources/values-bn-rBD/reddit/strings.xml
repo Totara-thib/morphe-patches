@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">১৮+ পোস্ট খোলার সময় স্বয়ংক্রিয়ভাবে ম্যাচিউর কন্টেন্ট সতর্কতা গ্রহণ করে। এর জন্য Reddit সেটিংসে ম্যাচিউর কন্টেন্ট এনাবল করা থাকা প্রয়োজন</string>
   <string name="morphe_remove_notification_dialog_title">নোটিফিকেশন পরামর্শ ডায়ালগ সরান</string>
   <string name="morphe_remove_notification_dialog_summary">সাবরেডিট ভিজিট করার সময় স্বয়ংক্রিয়ভাবে নোটিফিকেশন পরামর্শ ডায়ালগটি খারিজ করে দেয়</string>
+  <string name="morphe_permanently_disable_nsfw_title">স্থায়ীভাবে NSFW কন্টেন্ট নিষ্ক্রিয় করুন</string>
+  <string name="morphe_permanently_disable_nsfw_summary">সমস্ত অ্যাকাউন্ট এবং বেনামী ব্রাউজিংয়ের জন্য NSFW কন্টেন্ট এবং NSFW সার্চ ফলাফল নিষ্ক্রিয় করে। এটি আর পরিবর্তন করা যাবে না</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"সমস্ত অ্যাকাউন্ট এবং বেনামী ব্রাউজিংয়ের জন্য NSFW কন্টেন্ট এবং NSFW সার্চ ফলাফল নিষ্ক্রিয় করা হবে।
+
+এটি অ্যাপের ভেতর থেকে বন্ধ করা যাবে না। শুধুমাত্র অ্যাপ ডাটা ক্লিয়ার করলে এটি বাতিল হবে।"</string>
+  <string name="morphe_nsfw_blocked_title">NSFW কন্টেন্ট স্থায়ীভাবে নিষ্ক্রিয় করা হয়েছে</string>
+  <string name="morphe_nsfw_blocked_message">NSFW কন্টেন্ট স্থায়ীভাবে নিষ্ক্রিয় করা থাকায় এই কন্টেন্টটি পাওয়া যাচ্ছে না।</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW সতর্কতা ডায়ালগ সরান</string>
   <string name="morphe_remove_nsfw_dialog_summary">সাবরেডিট ভিজিট করার সময় স্বয়ংক্রিয়ভাবে NSFW বিষয়বস্তু সতর্কতা গ্রহণ করে</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

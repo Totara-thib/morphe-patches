@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">在打开 18+ 帖子时自动接受成人内容警告。要求在 Reddit 设置中启用成人内容</string>
   <string name="morphe_remove_notification_dialog_title">移除通知建议对话框</string>
   <string name="morphe_remove_notification_dialog_summary">在访问subreddit时自动关闭通知建议对话框</string>
+  <string name="morphe_permanently_disable_nsfw_title">永久禁用 NSFW 内容</string>
+  <string name="morphe_permanently_disable_nsfw_summary">为所有账号和匿名浏览禁用 NSFW 内容及 NSFW 搜索结果。此操作无法撤销</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"所有账号和匿名浏览将禁用 NSFW 内容及 NSFW 搜索结果。
+
+此项设置无法在应用内关闭。只有清除应用数据才能撤销此操作。"</string>
+  <string name="morphe_nsfw_blocked_title">NSFW 内容已被永久禁用</string>
+  <string name="morphe_nsfw_blocked_message">由于 NSFW 内容已被永久禁用，该内容不可用。</string>
   <string name="morphe_remove_nsfw_dialog_title">移除 NSFW 警告对话框</string>
   <string name="morphe_remove_nsfw_dialog_summary">访问 subreddit 时自动接受 NSFW 内容警告</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

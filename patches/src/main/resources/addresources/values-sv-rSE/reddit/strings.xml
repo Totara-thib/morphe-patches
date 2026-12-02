@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Accepterar automatiskt varningen för vuxet innehåll när en 18+-post öppnas. Kräver att vuxet innehåll är aktiverat i Reddit-inställningarna</string>
   <string name="morphe_remove_notification_dialog_title">Ta bort dialogruta för aviseringsförslag</string>
   <string name="morphe_remove_notification_dialog_summary">Avfärdar dialogrutan för aviseringsförslag automatiskt när du besöker en subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Inaktivera NSFW-innehåll permanent</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Inaktiverar NSFW-innehåll och NSFW-sökresultat för alla konton och anonym surfning. Detta kan inte ångras</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW-innehåll och NSFW-sökresultat kommer att inaktiveras för alla konton och anonym surfning.
+
+Detta kan inte stängas av i appen. Endast rensning av appdata ångrar detta."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW-innehåll är permanent inaktiverat</string>
+  <string name="morphe_nsfw_blocked_message">Det här innehållet är inte tillgängligt eftersom NSFW-innehåll är permanent inaktiverat.</string>
   <string name="morphe_remove_nsfw_dialog_title">Ta bort varningsdialogruta för 18+</string>
   <string name="morphe_remove_nsfw_dialog_summary">Accepterar varningen för 18+-innehåll automatiskt när du besöker en subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

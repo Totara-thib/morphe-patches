@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Glacann sé go huathoibríoch leis an rabhadh faoi ábhar do dhaoine fásta nuair a osclaítear postáil atá beartaithe do dhaoine 18+ nó níos sine. Éilíonn sé go mbeadh ábhar do dhaoine fásta cumasaithe i socruithe Reddit.</string>
   <string name="morphe_remove_notification_dialog_title">Bain an dialóg moladh fógra</string>
   <string name="morphe_remove_notification_dialog_summary">Diúltaíonn sé go huathoibríoch don chomhrá moladh fógra nuair a thugtar cuairt ar fho-reddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Lean go buan NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Díghníomhhaigh ábhar NSFW agus toradh cuardaigh NSFW do gach cuntas agus browse anonymous. Ní féidir é seo a dhídhéanamh</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Déanfar díghníomhú ar ábhar NSFW agus ar thorthaí cuardaigh NSFW do gach cuntas agus browse anonymous.
+
+Ní féidir é seo a mhúchadh sa h-app. Ní féidir é a dhídhéanamh ach trí shórtáil sonraí an app."</string>
+  <string name="morphe_nsfw_blocked_title">Tá ábhar NSFW díghníomhhaithe go buan</string>
+  <string name="morphe_nsfw_blocked_message">Níl an t-ábhar seo ar fáil mar tá ábhar NSFW díghníomhhaithe go buan.</string>
   <string name="morphe_remove_nsfw_dialog_title">Bain an comhrá rabhaidh NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Glacann sé go huathoibríoch leis an rabhadh faoi ábhar NSFW nuair a thugtar cuairt ar fho-reddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

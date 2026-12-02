@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Автоматически принимает предупреждение о контенте для взрослых при открытии поста 18+. Требуется, чтобы контент для взрослых был разрешен в настройках Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Удалить диалоговое окно предложения уведомлений</string>
   <string name="morphe_remove_notification_dialog_summary">Автоматически закрывает диалоговое окно с предложением уведомления при посещении сабреддита</string>
+  <string name="morphe_permanently_disable_nsfw_title">Безвозвратно отключить контент NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Отключает контент NSFW и результаты поиска NSFW для всех аккаунтов и анонимного просмотра. Это действие нельзя отменить</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Контент NSFW и результаты поиска NSFW будут отключены для всех аккаунтов и анонимного просмотра.
+
+Эту настройку нельзя изменить в приложении. Отменить действие можно только путем очистки данных приложения."</string>
+  <string name="morphe_nsfw_blocked_title">Контент NSFW отключен безвозвратно</string>
+  <string name="morphe_nsfw_blocked_message">Этот контент недоступен, так как контент NSFW отключен безвозвратно.</string>
   <string name="morphe_remove_nsfw_dialog_title">Удалить диалоговое окно предупреждения о NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Автоматически принимает предупреждение о контенте для взрослых при посещении сабреддита</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

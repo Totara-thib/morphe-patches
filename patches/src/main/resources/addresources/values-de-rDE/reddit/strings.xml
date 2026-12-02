@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Akzeptiert automatisch die Warnung für Mature-Inhalte beim Öffnen eines 18+-Posts. Erfordert, dass Mature-Inhalte in den Reddit-Einstellungen aktiviert sind</string>
   <string name="morphe_remove_notification_dialog_title">Benachrichtigungs-Vorschlagsdialog entfernen</string>
   <string name="morphe_remove_notification_dialog_summary">Entfernt den Benachrichtigungsvorschlagsdialog automatisch beim Besuch eines Subreddits</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW-Inhalte dauerhaft deaktivieren</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Deaktiviert NSFW-Inhalte und NSFW-Suchergebnisse für alle Konten und das anonyme Surfen. Dies kann nicht rückgängig gemacht werden</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW-Inhalte und NSFW-Suchergebnisse werden für alle Konten und das anonyme Surfen deaktiviert.
+
+Dies kann nicht in der App deaktiviert werden. Nur das Löschen der App-Daten macht dies rückgängig."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW-Inhalte sind dauerhaft deaktiviert</string>
+  <string name="morphe_nsfw_blocked_message">Dieser Inhalt ist nicht verfügbar, da NSFW-Inhalte dauerhaft deaktiviert sind.</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW-Warnungsdialog entfernen</string>
   <string name="morphe_remove_nsfw_dialog_summary">Akzeptiert die NSFW-Inhaltswarnung automatisch beim Besuch eines Subreddits</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

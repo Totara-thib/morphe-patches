@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Secara otomatis menerima peringatan konten dewasa saat membuka postingan 18+. Memerlukan konten dewasa untuk diaktifkan di pengaturan Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Hapus dialog saran notifikasi</string>
   <string name="morphe_remove_notification_dialog_summary">Secara otomatis menutup dialog saran notifikasi saat mengunjungi subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Nonaktifkan konten NSFW secara permanen</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Menonaktifkan konten NSFW dan hasil pencarian NSFW untuk semua akun dan penjelajahan anonim. Hal ini tidak dapat dibatalkan</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Konten NSFW dan hasil pencarian NSFW akan dinonaktifkan untuk semua akun dan penjelajahan anonim.
+
+Ini tidak dapat dimatikan di dalam aplikasi. Hanya menghapus data aplikasi yang dapat membatalkannya."</string>
+  <string name="morphe_nsfw_blocked_title">Konten NSFW dinonaktifkan secara permanen</string>
+  <string name="morphe_nsfw_blocked_message">Konten ini tidak tersedia karena konten NSFW dinonaktifkan secara permanen.</string>
   <string name="morphe_remove_nsfw_dialog_title">Hapus dialog peringatan NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Secara otomatis menerima peringatan konten NSFW saat mengunjungi subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

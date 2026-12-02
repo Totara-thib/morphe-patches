@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Samþykkir sjálfkrafa viðvörun um fullborið efni þegar opnað er á færslu fyrir 18 ára og upp. Krefst þess að fullborið efni sé virkt í stillingum Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Fjarlægja glugga með tilkynningartillögu</string>
   <string name="morphe_remove_notification_dialog_summary">Fjarlægir sjálfkrafa tilkynningartillögu gluggann þegar heimsótt er undirredditt</string>
+  <string name="morphe_permanently_disable_nsfw_title">Öldugga NSFW-efni varanlega</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Ölduggar NSFW-efni og NSFW-leitarsetForeground fyrir öll reikningar og nafnlausa blaðrun. Þetta má ekki afturkalla</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW-efni og NSFW-leitarsetForeground verða örguð fyrir öll reikningar og nafnlausa blaðrun.
+
+Þetta má ekki slökkva í appinu. Aðeins með því að hreinsa gögn appsins má þetta afturkalla."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW-efni er varanlega örguð</string>
+  <string name="morphe_nsfw_blocked_message">Þetta efni er ekki aðgengilegt því NSFW-efni er varanlega örguð.</string>
   <string name="morphe_remove_nsfw_dialog_title">Fjarlægja NSFW viðvörunargluggann</string>
   <string name="morphe_remove_nsfw_dialog_summary">Fjarlægir sjálfkrafa NSFW efnisviðvörun þegar heimsótt er undirredditt</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

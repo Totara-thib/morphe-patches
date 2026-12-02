@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">18+ post bat irekitzean helduen edukizko ohartupena automatikoki onartzen du. Reddit-en konfigurazioan helduen edukizkoa aktibatuta izatea behar du</string>
   <string name="morphe_remove_notification_dialog_title">Kendu jakinarazpen-iradokizunaren elkarrizketa-koadroa</string>
   <string name="morphe_remove_notification_dialog_summary">Jakinarazpen-iradokizunaren elkarrizketa automatikoki ixten du subreddit bat bisitatzean</string>
+  <string name="morphe_permanently_disable_nsfw_title">Desgaitu betirako NSFW edukia</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Desgaitzen du NSFW edukia eta NSFW bilaketen emaitzak kontu guztirako eta aipatze gabeko arakastan. Ezin da honi bide atzera egin</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW edukia eta NSFW bilaketen emaitzak desgaituko dira kontu guztirako eta aipatze gabeko arakastan.
+
+Aplikazioan ezin da haudesgaitu. Aplikazioaren datuak garbitzeak bakarrik undo egiten du."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW edukia betirako desgaituta dago</string>
+  <string name="morphe_nsfw_blocked_message">Eduki hau eskuragarri ez da, NSFW edukia betirako desgaituta dagoelako.</string>
   <string name="morphe_remove_nsfw_dialog_title">Kendu NSFW ohartarazpen elkarrizketa-koadroa</string>
   <string name="morphe_remove_nsfw_dialog_summary">NSFW edukiaren abisua automatikoki onartzen du subreddit bat bisitatzean</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

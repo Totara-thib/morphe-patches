@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">የ18+ ፅሁፎችን ሲከፍቱ የበሰሉ ይዘቶች ማስጠንቀቂያን በራሱ ይቀበላል። ይህ እንዲያገለግል በReddit ቅንብሮች ውስጥ የበሰሉ ይዘቶች እንዲፈቀዱ ማድረግ ያስፈልጋል</string>
   <string name="morphe_remove_notification_dialog_title">የማሳወቂያ ጥቆማ ሳጥኑን አስወግድ</string>
   <string name="morphe_remove_notification_dialog_summary">አንድን subreddit በሚጎበኙበት ጊዜ የማሳወቂያ ጥቆማ ዲያሎጉን በራሱ ያስወግዳል</string>
+  <string name="morphe_permanently_disable_nsfw_title">የNSFW ይዘቶችን በቋሚነት አግድ</string>
+  <string name="morphe_permanently_disable_nsfw_summary">ለማንኛውም አካውንቶች እና ለስም አልባ ትصفህ የNSFW ይዘቶችን እና የNSFW ፍለጋ ውጤቶችን ያግዳል፡፡ ይህ ሊመለስ አይችልም</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"ለማንኛውም አካውንቶች እና ለስም አልባ ትصفህ የNSFW ይዘቶች እና የNSFW ፍለጋ ውጤቶች ይታገዳሉ።
+
+ይህ በ应用程序ው ውስጥ ሊጠፋ አይችልም። ሊመለስ የሚችለው የ应用程序ውን ዳታ በማጽዳት ብቻ ነው።"</string>
+  <string name="morphe_nsfw_blocked_title">የNSFW ይዘቶች በቋሚነት ታግደዋል</string>
+  <string name="morphe_nsfw_blocked_message">የNSFW ይዘቶች በቋሚነት ስለታገዱ ይህ ይዘት አይገኝም።</string>
   <string name="morphe_remove_nsfw_dialog_title">የNSFW ማስጠንቀቂያ ሳጥኑን አስወግድ</string>
   <string name="morphe_remove_nsfw_dialog_summary">አንድን subreddit በሚጎበኙበት ጊዜ የ NSFW ይዘት ማስጠንቀቂያን በራሱ ይቀበላል</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

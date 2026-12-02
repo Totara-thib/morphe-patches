@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">18+ нийтлэл нээхэд насанд хүрэгсдийн агуулгын анхааруулгыг автоматаар зөвшөөрнө. Reddit тохиргоонд насанд хүрэгсдийн агуулгыг идэвхжүүлсэн байх шаардлагатай</string>
   <string name="morphe_remove_notification_dialog_title">Мэдэгдлийн зөвлөмжийн цонхыг устгах</string>
   <string name="morphe_remove_notification_dialog_summary">Subreddit-д зочилөх үед мэдэгдлийн санал болгох цонхыг автоматаар хаах</string>
+  <string name="morphe_permanently_disable_nsfw_title">NSFW контентыг бүрмөсөн идэвхгүй болгох</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Бүх бүртгэл болон нэрээ нууцлан үзэх горимд NSFW контент болон NSFW хайлтын үр дүнг идэвхгүй болгоно. Үүнийг буцаан сэргээх боломжгүй</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Бүх бүртгэл болон нэрээ нууцлан үзэх горимд NSFW контент болон NSFW хайлтын үр дүн идэвхгүй болно.
+
+Үүнийг аппликейшн дотор унтраах боломжгүй. Зөвхөн апп-ын өгөгдлийг устгаснаар буцаан сэргээнэ."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW контентыг бүрмөсөн идэвхгүй болгосон</string>
+  <string name="morphe_nsfw_blocked_message">NSFW контент бүрмөсөн идэвхгүй болгосон тул энэхүү контентыг үзэх боломжгүй байна.</string>
   <string name="morphe_remove_nsfw_dialog_title">NSFW анхааруулгын цонхыг устгах</string>
   <string name="morphe_remove_nsfw_dialog_summary">Subreddit-д зочилөх үед NSFW агуулгын анхааруулгыг автоматаар зөвшөөрөх</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

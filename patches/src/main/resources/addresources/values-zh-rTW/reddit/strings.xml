@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">在開啟 18+ 貼文時自動接受成人內容警告。需要在 Reddit 設定中啟用成人內容</string>
   <string name="morphe_remove_notification_dialog_title">移除通知建議對話框</string>
   <string name="morphe_remove_notification_dialog_summary">前往 subreddit 時自動解除通知建議對話方塊</string>
+  <string name="morphe_permanently_disable_nsfw_title">永久停用 NSFW 內容</string>
+  <string name="morphe_permanently_disable_nsfw_summary">為所有帳戶和匿名瀏覽停用 NSFW 內容及 NSFW 搜尋結果。此操作無法撤銷</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"所有帳戶和匿名瀏覽的 NSFW 內容及 NSFW 搜尋結果將被停用。
+
+此設定無法在應用程式中關閉。僅能透過清除應用程式資料來撤銷此操作。"</string>
+  <string name="morphe_nsfw_blocked_title">NSFW 內容已永久停用</string>
+  <string name="morphe_nsfw_blocked_message">由於 NSFW 內容已永久停用，因此無法顯示此內容。</string>
   <string name="morphe_remove_nsfw_dialog_title">移除 NSFW 警告對話框</string>
   <string name="morphe_remove_nsfw_dialog_summary">在造訪 subreddit 時，自動接受 NSFW 內容警告</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

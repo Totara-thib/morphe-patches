@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Yamukela ngokuzenzakalela isixwayiso socishe ovuthile lapho uvula iphosti ye-18+. Kudingeka okuqukethwe okuvuthile kuvunyelwe kuzilungiselelo zeReddit</string>
   <string name="morphe_remove_notification_dialog_title">Susa i-dialog ya-notification suggestion</string>
   <string name="morphe_remove_notification_dialog_summary">Iqeda ngokuzenzakalela idayalogi yesiphakamiso sesaziso lapho uvakashela i-subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">Vala okuphakathi kwezinto ze-NSFW unomphela</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Kuvala okuphakathi kwezinto ze-NSFW nemiphumela yokusesha ye-NSFW kuzo zonke izakhali nokubheka ngokungaziwa. Lokhu akuveleki ukukuhoxisa</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Okuphakathi kwezinto ze-NSFW nemiphumela yokusesha ye-NSFW kuzovalwa kuzo zonke izakhali nokubheka ngokungaziwa.
+
+Lokhu angeke kuvalwe ohlelweni lwe-app. Ukusula idatha ye-app kuphela okungakuhoxisa."</string>
+  <string name="morphe_nsfw_blocked_title">Okuphakathi kwezinto ze-NSFW kuvaliwe unomphela</string>
+  <string name="morphe_nsfw_blocked_message">Loku okuphakathi akutholakali ngoba okuphakathi kwezinto ze-NSFW kuvaliwe unomphela.</string>
   <string name="morphe_remove_nsfw_dialog_title">Susa i-dialog yewarning ye-NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Iamukela ngokuzenzakalela isixwayiso socingo lwe-NSFW lapho uvakashela i-subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

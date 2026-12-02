@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Аўтаматычна прымае папярэджанне пра кантэнт для дарослых пры адкрыцці паста 18+. Патрабуе ўключаэння кантэнту для дарослых у наладах Reddit</string>
   <string name="morphe_remove_notification_dialog_title">Выдаліць дыялогавае акно з прапановай паведамленняў</string>
   <string name="morphe_remove_notification_dialog_summary">Аўтаматычна закрывае дыялогавае акно з прапановай паведамленняў пры наведванні ў сабрэдыт</string>
+  <string name="morphe_permanently_disable_nsfw_title">Назаўсёжды адключыць кантэнт NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Адключае кантэнт NSFW і вынікі пошуку NSFW для ўсіх уліхавак і анонімнага прагляда. Гэта нельга скасаваць</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Кантэнт NSFW і вынікі пошуку NSFW будуць адключаны для ўсіх уліхавак і анонімнага прагляда.
+
+Гэта нельга адключыць у праграме. Скасаваць гэта можна толькі ачысціўшы даныя праграмы."</string>
+  <string name="morphe_nsfw_blocked_title">Кантэнт NSFW назаўсёжды адключаны</string>
+  <string name="morphe_nsfw_blocked_message">Гэты кантэнт недаступны, паколькі кантэнт NSFW назаўсёжды адключаны.</string>
   <string name="morphe_remove_nsfw_dialog_title">Выдаліць дыялогавае акно з папярэджаннем NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Аўтаматычна прымае папярэджанне аб кантэнце NSFW пры наведванні ў сабрэдыт</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

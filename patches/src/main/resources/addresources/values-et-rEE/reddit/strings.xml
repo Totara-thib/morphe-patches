@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Nõustub automaatselt täiskasvanute sisu hoiatusega 18+ postit avades. Nõuab täiskasvanute sisu lubamist Redditi seadetest</string>
   <string name="morphe_remove_notification_dialog_title">Eemaldage teavituste soovituse dialoog</string>
   <string name="morphe_remove_notification_dialog_summary">Sulgeb automaatselt teavituste soovitusdialoogi subredditis külastamisel</string>
+  <string name="morphe_permanently_disable_nsfw_title">্ষিকী NSFW-sisu keelamine</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Keelab NSFW-sisu ja NSFW otsingutulemused kõigi kontade ja anonüümse sirvimise jaoks. Seda ei saa tagasi pöördata</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"NSFW-sisu ja NSFW otsingutulemused on keelatud kõigi kontade ja anonüümse sirvimise jaoks.
+
+Seda ei saa rakenduses välja lülitada. See on tühistatav ainult rakenduse andmete puhastamisega."</string>
+  <string name="morphe_nsfw_blocked_title">NSFW-sisu on püsivalt keelatud</string>
+  <string name="morphe_nsfw_blocked_message">See sisu pole saadaval, kuna NSFW-sisu on püsivalt keelatud.</string>
   <string name="morphe_remove_nsfw_dialog_title">Eemaldage NSFW hoiatuse dialoog</string>
   <string name="morphe_remove_nsfw_dialog_summary">Nõustub automaatselt NSFW sisu hoiatusega subredditis külastamisel</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

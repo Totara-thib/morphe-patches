@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">Automatycznie akceptuje ostrzeżenie o treściach dla dorosłych przy otwieraniu postów 18+. Wymaga włączenia treści dla dorosłych w ustawieniach Reddita</string>
   <string name="morphe_remove_notification_dialog_title">Usuń okno z sugestią powiadomień</string>
   <string name="morphe_remove_notification_dialog_summary">Automatycznie zamyka okno sugerujące włączenie powiadomień podczas odwiedzania subreddita</string>
+  <string name="morphe_permanently_disable_nsfw_title">Na stałe wyłącz treści NSFW</string>
+  <string name="morphe_permanently_disable_nsfw_summary">Wyłącza treści NSFW oraz wyniki wyszukiwania NSFW dla wszystkich kont i przeglądania anonimowego. Tej operacji nie można cofnąć</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"Treści NSFW oraz wyniki wyszukiwania NSFW zostaną wyłączone dla wszystkich kont i przeglądania anonimowego.
+
+Nie można tego wyłączyć w aplikacji. Jedynym sposobem na cofnięcie tej zmiany jest wyczyszczenie danych aplikacji."</string>
+  <string name="morphe_nsfw_blocked_title">Treści NSFW zostały na stałe wyłączone</string>
+  <string name="morphe_nsfw_blocked_message">Ta treść jest niedostępna, ponieważ treści NSFW zostały na stałe wyłączone.</string>
   <string name="morphe_remove_nsfw_dialog_title">Usuń okno z ostrzeżeniem NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">Automatycznie akceptuje ostrzeżenie o treściach NSFW podczas odwiedzania subreddita</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->

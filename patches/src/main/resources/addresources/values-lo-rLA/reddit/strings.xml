@@ -387,6 +387,13 @@ Second \"item\" text"</string>
   <string name="morphe_remove_mature_post_dialog_summary">ຍອມຮັບຄຳເຕືອນເນື້ອຫາຜູ້ໃຫຍ່ໂດຍອັດຕະໂນມັດເມື່ອເປີດໂພສ 18+. ຮຽກຮ້ອງໃຫ້ເປີດໃຊ້ເນື້ອຫາຜູ້ໃຫຍ່ໃນການຕັ້ງຄ່າຂອງ Reddit</string>
   <string name="morphe_remove_notification_dialog_title">ລຶບກ່ອງໂຕ້ຕອບແນະນຳການແຈ້ງເຕືອນ</string>
   <string name="morphe_remove_notification_dialog_summary">ປິດກ່ອງໂຕ້ຕອບແນະນຳການແຈ້ງເຕືອນໂດຍອັດຕະໂນມັດ ເມື່ອເຂົ້າເຖິງ subreddit</string>
+  <string name="morphe_permanently_disable_nsfw_title">ປິດເນື້ອຫາ NSFW ຢ່າງຖາວອນ</string>
+  <string name="morphe_permanently_disable_nsfw_summary">ປິດເນື້ອຫາ NSFW ແລະ ຜົນການຄົ້ນຫາ NSFW ສຳລັບທຸກບັນຊີ ແລະ ການທ່ອງເວັບແບບບໍ່ລະບຸຕົວຕົນ. ການດຳເນີນການນີ້ບໍ່ສາມາດຍົກເລີກໄດ້</string>
+  <string name="morphe_permanently_disable_nsfw_user_dialog_message">"ເນື້ອຫາ NSFW ແລະ ຜົນການຄົ້ນຫາ NSFW ຈະຖືກປິດສຳລັບທຸກບັນຊີ ແລະ ການທ່ອງເວັບແບບບໍ່ລະບຸຕົວຕົນ.
+
+ສິ່ງນີ້ບໍ່ສາມາດປິດໄດ້ໃນແອັບ. ມີພຽງແຕ່ການລຶບຂໍ້ມູນແອັບເທົ່ານັ້ນທີ່ຈະຍົກເລີກມັນໄດ້."</string>
+  <string name="morphe_nsfw_blocked_title">ເນື້ອຫາ NSFW ຖືກປິດຢ່າງຖາວອນ</string>
+  <string name="morphe_nsfw_blocked_message">ເນື້ອຫານີ້ບໍ່ສາມາດນຳໃຊ້ໄດ້ ເພາະວ່າເນື້ອຫາ NSFW ຖືກປິດຢ່າງຖາວອນ.</string>
   <string name="morphe_remove_nsfw_dialog_title">ລຶບກ່ອງໂຕ້ຕອບເຕືອນ NSFW</string>
   <string name="morphe_remove_nsfw_dialog_summary">ຍອມຮັບຄຳເຕືອນເນື້ອຫາ NSFW ໂດຍອັດຕະໂນມັດ ເມື່ອເຂົ້າເຖິງ subreddit</string>
   <!-- layout.suspensionbanner.hideSuspensionBannerPatch -->
