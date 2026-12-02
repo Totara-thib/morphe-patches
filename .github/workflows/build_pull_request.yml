@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - dev
+      - tmp-ci-run
   pull_request:
     branches:
       - dev

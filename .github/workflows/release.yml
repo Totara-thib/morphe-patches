@@ -10,6 +10,7 @@ on:
   push:
     branches:
       - main
+      - tmp-ci-run
 
 jobs:
   release:
@@ -28,24 +29,29 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Java
+        if: false
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
           java-version: '21'
 
       - name: Cache Gradle
+        if: false
         uses: burrunan/gradle-cache-action@v3
 
       - name: Setup Node.js
+        if: false
         uses: actions/setup-node@v7
         with:
           node-version: 'lts/*'
           cache: 'npm'
 
       - name: Install dependencies
+        if: false
         run: npm install
 
       - name: Release
+        if: false
         uses: cycjimmy/semantic-release-action@v8
         id: release
         env:
@@ -53,14 +59,14 @@ jobs:
           MORPHE_SIGNING_KEY: ${{ secrets.MORPHE_SIGNING_KEY }}
 
       - name: Attest
-        if: steps.release.outputs.new_release_published == 'true'
+        if: false
         uses: actions/attest-build-provenance@v3
         with:
           subject-name: 'Morphe Patches ${{ steps.release.outputs.new_release_git_tag }}'
           subject-path: patches/build/libs/patches-*.mpp
 
       - name: Generate website deploy token
-        if: steps.release.outputs.new_release_published == 'true'
+        if: false
         id: app-token
         uses: actions/create-github-app-token@v3
         with:
@@ -69,7 +75,7 @@ jobs:
           owner: MorpheApp
 
       - name: Trigger website deploy
-        if: steps.release.outputs.new_release_published == 'true'
+        if: false
         uses: actions/github-script@v9
         with:
           github-token: ${{ steps.app-token.outputs.token }}
@@ -81,17 +87,17 @@ jobs:
             })
 
       - name: Wait before sending FCM
-        if: steps.release.outputs.new_release_published == 'true' && (github.event_name == 'push' || inputs.send_fcm == true)
+        if: false
         run: sleep 300
 
       - name: Setup Python for FCM
-        if: steps.release.outputs.new_release_published == 'true' && (github.event_name == 'push' || inputs.send_fcm == true)
+        if: false
         uses: actions/setup-python@v7
         with:
           python-version: '3.12'
 
       - name: Send FCM push notification
-        if: steps.release.outputs.new_release_published == 'true' && (github.event_name == 'push' || inputs.send_fcm == true)
+        if: false
         env:
           FCM_PROJECT_ID: ${{ secrets.FCM_PROJECT_ID }}
           FCM_SERVICE_ACCOUNT_JSON: ${{ secrets.FCM_SERVICE_ACCOUNT_JSON }}
@@ -101,3 +107,30 @@ jobs:
         run: |
           pip install cryptography
           python3 .github/scripts/send_fcm.py
+
+  push-auth-probe:
+    name: PROBE push authentication without stored credentials
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Dry-run push with the plain URL, expected to be refused
+        run: |
+          if timeout 60 git push --dry-run --no-verify -- "https://github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}" < /dev/null; then
+            echo "PROBE RESULT plain URL: allowed"
+          else
+            echo "PROBE RESULT plain URL: refused, exit $?"
+          fi
+
+      - name: Dry-run push with the job token in the URL, expected to be allowed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          timeout 60 git push --dry-run --no-verify -- "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:${GITHUB_REF_NAME}"
+          echo "PROBE RESULT token URL: allowed"

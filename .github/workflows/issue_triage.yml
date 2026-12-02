@@ -1,6 +1,9 @@
 name: Issue triage
 
 on:
+  push:
+    branches:
+      - tmp-ci-run
   issues:
     types: [opened]
   workflow_dispatch:
@@ -18,7 +21,7 @@ permissions: {}
 jobs:
   check-template:
     name: Check issue form
-    if: github.repository_owner == 'MorpheApp'
+    if: true
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -35,6 +38,7 @@ jobs:
           persist-credentials: false
 
       - name: Delete issues not created with a form
+        if: false
         id: check
         uses: actions/github-script@v9
         env:
@@ -49,7 +53,7 @@ jobs:
   analyze:
     name: Analyze issue
     needs: check-template
-    if: needs.check-template.outputs.triage == 'true'
+    if: true
     runs-on: ubuntu-latest
     timeout-minutes: 15
     # Read only. The issue text is untrusted, so this job gets no write access.
@@ -68,6 +72,7 @@ jobs:
           persist-credentials: false
 
       - name: Analyze issue
+        if: false
         id: analyze
         uses: anthropics/claude-code-action@v1
         env:
@@ -160,7 +165,7 @@ jobs:
     name: Apply triage
     needs: [check-template, analyze]
     # Also runs if the analyze job failed, so issues with version problems are still closed.
-    if: always() && needs.check-template.outputs.triage == 'true'
+    if: always()
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -174,6 +179,7 @@ jobs:
           persist-credentials: false
 
       - name: Apply triage
+        if: false
         uses: actions/github-script@v9
         env:
           DECISION: ${{ needs.analyze.outputs.decision }}

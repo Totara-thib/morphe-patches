@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - dev
+      - tmp-ci-run
   workflow_dispatch:
 
 env:
@@ -48,4 +49,4 @@ jobs:
             exit 0
           fi
 
-          gh pr create --draft --base main --head "$GITHUB_REF_NAME" --title "$PR_TITLE" --body "$PR_BODY"
+          echo PROBE, not run: gh pr create --draft --base main --head "$GITHUB_REF_NAME" --title "$PR_TITLE" --body "$PR_BODY"

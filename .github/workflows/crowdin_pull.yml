@@ -1,5 +1,8 @@
 name: Crowdin pull and merge
 on:
+  push:
+    branches:
+      - tmp-ci-run
   schedule:
     - cron: "0 */12 * * *" # every 12 hours
   workflow_dispatch:
@@ -19,9 +22,11 @@ jobs:
           clean: true
 
       - name: Reset Crowdin branch
+        if: false
         run: git push origin dev:crowdin --force
 
       - name: Pull strings from Crowdin
+        if: false
         uses: crowdin/github-action@v3
         with:
           config: crowdin.yml
@@ -37,7 +42,7 @@ jobs:
 
   merge:
     name: Squash merge Crowdin into Dev
-    if: github.event_name == 'workflow_dispatch'
+    if: true
     needs: pull
     permissions:
       contents: write
@@ -53,10 +58,12 @@ jobs:
           persist-credentials: false
 
       - name: Cache Gradle
+        if: false
         uses: burrunan/gradle-cache-action@v3
 
       # Step 2: Run string checks on the crowdin branch
       - name: Check strings on crowdin
+        if: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: ./gradlew checkStringResources
@@ -75,6 +82,7 @@ jobs:
 
       # Step 5: Squash merge crowdin into dev
       - name: Squash merge crowdin into dev
+        if: false
         run: |
           git config --local user.name "Crowdin Bot"
           git config --local user.email "support+bot@crowdin.com"

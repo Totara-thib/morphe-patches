@@ -1,6 +1,9 @@
 name: Issue cleanup
 
 on:
+  push:
+    branches:
+      - tmp-ci-run
   schedule:
     - cron: '23 * * * *'
   workflow_dispatch:
@@ -10,7 +13,7 @@ permissions: {}
 jobs:
   cleanup:
     name: Clean up issues
-    if: github.repository_owner == 'MorpheApp'
+    if: true
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -24,6 +27,7 @@ jobs:
           persist-credentials: false
 
       - name: Delete comments rejected by a maintainer
+        if: false
         uses: actions/github-script@v9
         env:
           # Changes are only applied when this repository variable is "live".
@@ -34,6 +38,7 @@ jobs:
             await run({ github, context, core });
 
       - name: Close issues without a reply
+        if: false
         uses: actions/github-script@v9
         env:
           TRIAGE_MODE: ${{ vars.ISSUE_TRIAGE_MODE }}

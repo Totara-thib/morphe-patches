@@ -5,8 +5,7 @@ on:
   push:
     branches:
       - dev
-    paths:
-      - patches/src/main/resources/addresources/values/**/strings.xml
+      - tmp-ci-run
 
 jobs:
   push:
@@ -24,6 +23,7 @@ jobs:
           persist-credentials: false
 
       - name: Push strings
+        if: false
         uses: crowdin/github-action@v3
         with:
           config: crowdin.yml

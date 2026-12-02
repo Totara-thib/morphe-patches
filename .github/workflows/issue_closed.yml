@@ -1,6 +1,9 @@
 name: Issue closed
 
 on:
+  push:
+    branches:
+      - tmp-ci-run
   issues:
     types: [closed]
 
@@ -9,7 +12,7 @@ permissions: {}
 jobs:
   remove-duplicate-label:
     name: Remove possible duplicate label
-    if: github.repository_owner == 'MorpheApp' && github.event.issue.state_reason == 'duplicate'
+    if: true
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -23,6 +26,7 @@ jobs:
           persist-credentials: false
 
       - name: Remove possible duplicate label
+        if: false
         uses: actions/github-script@v9
         env:
           # Changes are only applied when this repository variable is "live".
